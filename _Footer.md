@@ -1,0 +1,1 @@
+[Как пользоваться тренажёром](https://github.com/devmanorg/tech-interview-docs/wiki/Тренажёр-для-подготовки)
