@@ -1,1 +1,1 @@
-Welcome to the tech-interview-docs wiki!
+Здесь собраны материалы для подготовки к техническому интервью.
